@@ -14,11 +14,8 @@ def show_dashboard():
     # Model XGBoost performance diinput manual di bagian leaderboard.
     
     # Baca dataframe asli HANYA untuk mengambil statistik (Total pasien, Avg BMI)
-    dataset_filename = "malnutrition_data .csv"
+    dataset_filename = "malnutrition_data.csv"
     import os
-    if not os.path.exists(dataset_filename):
-        dataset_filename = "malnutrition_data.csv"
-        
     try:
         df = pd.read_csv(dataset_filename)
         df = df.drop_duplicates()

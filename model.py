@@ -58,9 +58,7 @@ if __name__ == "__main__":
     print(f"✅ Model yang dimuat: {list(models_dict.keys())}")
     print(f"✅ Tipe model: {type(models_dict['XGBoost']).__name__}")
 
-    dataset_filename = "malnutrition_data .csv"
-    if not os.path.exists(dataset_filename):
-        dataset_filename = "malnutrition_data.csv"
+    dataset_filename = "malnutrition_data.csv"
 
     if not os.path.exists(dataset_filename):
         print(f"❌ Dataset tidak ditemukan: {dataset_filename}")

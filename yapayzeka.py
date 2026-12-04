@@ -32,7 +32,7 @@ plt.rcParams["figure.figsize"] = (8, 5)
 # =========================
 # Load dataset
 # =========================
-df = pd.read_csv("malnutrition_data .csv")
+df = pd.read_csv("malnutrition_data.csv")
 df.head()
 
 # =========================
